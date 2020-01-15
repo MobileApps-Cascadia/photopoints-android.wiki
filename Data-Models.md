@@ -1,5 +1,3 @@
-## Data Models
-
 Below are the data models used by the app and a brief description of each
 
 <table>

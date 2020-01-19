@@ -10,5 +10,5 @@ The app contains the following sections:
 * A map to enable the users to find the photopoints
 * A barcode scanner to allow the app to identify the specimen from a QR code displayed on a sign near the specimen
 * The ability to take a photo of the identified specimen and submit for upload
-* An optional short questionnaire about the plant for the user to submit.
+* An optional short questionnaire about the plant for the user to submit
 

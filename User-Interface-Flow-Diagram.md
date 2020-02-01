@@ -1,1 +1,1 @@
-![User Interface Flow Diagram](Assets/UI_Flow.png)
+![User Interface Flow Diagram](https://github.com/MobileApps-Cascadia/photopoints-android/blob/develop/Assets/UI_Flow.png)

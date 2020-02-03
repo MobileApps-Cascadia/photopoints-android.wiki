@@ -10,3 +10,5 @@ Below are the data models used by the app and a brief description of each
 
 
 </table>
+
+![Data Model Flow](https://github.com/MobileApps-Cascadia/photopoints-android/blob/develop/Assets/DataModel_Flow.png)
